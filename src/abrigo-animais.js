@@ -17,9 +17,9 @@ class AbrigoAnimais {
     const p2 = brinquedosPessoa2.split(",").map(b => b.trim().toUpperCase());
     const ordem = ordemAnimais.split(",").map(a => a.trim());
 
-    const allBrinquedos = [...p1, ...p2];
-    const brinquedoSet = new Set(allBrinquedos);
-    if (brinquedoSet.size !== allBrinquedos.length || ![...brinquedoSet].every(b => brinquedosValidos.includes(b))) {
+    const todosBrinquedos = [...p1, ...p2];
+    const brinquedoSet = new Set(todosBrinquedos);
+    if (brinquedoSet.size !== todosBrinquedos.length || ![...brinquedoSet].every(b => brinquedosValidos.includes(b))) {
       return "Brinquedo inválido";
     }
 
